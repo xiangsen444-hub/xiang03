@@ -1,0 +1,10 @@
+requests
+sounddevice
+soundfile
+numpy
+pyperclip
+pyautogui
+keyboard
+pygetwindow
+opencv-python
+Pillow

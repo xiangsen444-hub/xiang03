@@ -1,0 +1,19 @@
+# 含火山引擎密钥，禁止上传
+config.ini
+
+# 校准生成的按钮截图（含个人屏幕信息）
+voice_toggle.png
+hold_button.png
+
+# Python
+__pycache__/
+*.pyc
+.ruff_cache/
+
+# 临时音频
+*.wav
+test.wav
+
+# Windows
+Thumbs.db
+desktop.ini
